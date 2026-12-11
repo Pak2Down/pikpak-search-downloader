@@ -1,46 +1,33 @@
-# ⚡ PikPak SD v1.0 — Smart Search & 8–16x Batch Downloader
+# ⚡ PikPak Cloud Finder — Smart Search & Direct Downloader
 
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20(64--bit)-2D3748?style=flat-square)](#quick-start)
 [![License: MIT](https://img.shields.io/badge/License-MIT-F59E0B?style=flat-square)](LICENSE)
-[![PikPak Invite](https://img.shields.io/badge/PikPak-Invite%20Code%2033284309-F59E0B?style=flat-square)](https://mypikpak.com/drive/activity/invited?invitation-code=33284309)
+[![PikPak Bonus](https://img.shields.io/badge/PikPak%20Bonus-Code%2033284309-F59E0B?style=flat-square)](https://mypikpak.com/drive/activity/invited?invitation-code=33284309)
 
-A fast, lightweight **companion desktop utility for Windows** that pairs seamlessly with your PikPak account—combining multi-source public share & magnet discovery with high-speed batch downloading (**8 to 16 simultaneous files**) powered by PikPak's cloud caching engine.
-
----
-
-## ⚡ Built to Supercharge Your PikPak Workflow
-
-Designed specifically for desktop power users who manage large download queues on PC:
-
-- **🔍 Multi-Source Public File & Link Discovery:** Searches curated public indexes and major web search engines (Google, Bing, DuckDuckGo, and Cloud Magnets) so you can find public `mypikpak.com/s/` links and magnets right inside the app.
-- **🚀 8 to 16 Simultaneous File Downloads:** Automatically scales with your PikPak tier—Free accounts download cleanly at 1 file at a time, while **PikPak VIP** accounts auto-boost to **8 simultaneous files** (adjustable up to **16** in Settings).
-- **⚡ Segmented HTTP Range Acceleration:** Splits large files across up to **30 concurrent HTTP connections** with block-level resume to saturate your PC's download bandwidth.
-- **🧹 Automatic Cloud Space Housekeeping:** Cleans up temporary restored/cached files on your PikPak Drive right after downloading to your PC, plus a **1-Click Empty Trash** tool in Settings.
+A fast, modern desktop application for Windows to search public **PikPak Share links** (`mypikpak.com/s/`) and **Cloud Magnet resources**, cache them in PikPak Cloud at full speed, and download directly to your PC — without browser CAPTCHA interruptions or bloated torrent clients.
 
 ---
 
-## 🎁 Step 1: Create a Free PikPak Account & Support the Project
+## 🎁 Step 1: Get Bonus Free PikPak Storage (Recommended)
 
-Every free PikPak account starts with **6 GB** of high-speed cloud storage and instant magnet caching, while upgrading to **PikPak VIP** unlocks **10 TB** of cloud storage plus the **8–16 simultaneous file** acceleration in this app:
+PikPak gives free accounts **6 GB** of high-speed cloud storage & instant magnet caching — and registering with an invitation link unlocks **bonus free cloud storage**:
 
 | Resource | Link |
 | :--- | :--- |
-| 🎁 **Free PikPak Account (6 GB Cloud)** | **[Create Free PikPak Account](https://mypikpak.com/drive/activity/invited?invitation-code=33284309)** (`Code: 33284309`) |
-| 📝 **+Register (gold sidebar button)** | **[Register with Developer Invite Link](https://mypikpak.com?invitation-code=33284309)** |
-| 👑 **PikPak VIP (10 TB + 8–16x Parallel Boost)** | **[Upgrade to PikPak Premium](https://mypikpak.com/drive/payment?invitation-code=33284309)** |
+| 🎁 **Sign Up / App Install Bonus** | **[Create Free PikPak Account (+Bonus Storage)](https://mypikpak.com/drive/activity/invited?invitation-code=33284309)** (`Code: 33284309`) |
+| 📝 **+Register (gold sidebar button)** | **[Register with my invite link](https://mypikpak.com?invitation-code=33284309)** |
+| 👑 **PikPak VIP (10 TB + Unlimited Speed)** | **[Upgrade to PikPak Premium](https://mypikpak.com/drive/payment?invitation-code=33284309)** |
 | ⚡ **Cloud Torrent / Magnet Boost** | **[How PikPak Torrent Cloud Caching Works](https://mypikpak.com/bt-intro?invitation-code=33284309)** |
 | 🌐 **Official PikPak Web Drive** | **[Open PikPak Official Website](https://mypikpak.com/en-US?invitation-code=33284309)** |
 | 💼 **Creators & Affiliates (+10% Bonus)** | **[Join PikPak Referral Program Pro](https://mypikpak.com/referral/intro?invite_code=tB582s9e)** |
-
-> **💖 Support the Project:** I built this companion app to be completely free, with no paywalls or locked features. If it saves you time finding files and speeding up your downloads, creating your account or upgrading through the invitation links above costs you nothing extra — and it truly helps keep this project alive with regular updates and new features!
 
 ---
 
 ## ✨ Key Features
 
-- **Multi-Source Share & Magnet Search:**
-  - Queries curated public PikPak share indexes alongside **Google Custom Search**, **Bing Search**, and **DuckDuckGo** to surface active `mypikpak.com/s/` links.
-  - **Cloud Magnet On by Default:** the **Cloud Magnet** checkbox (`Knaben`, `Torrents-CSV`, `APIBay`) is enabled by default so you can discover both direct share links and cloud-cacheable magnets in one search (share links are shown first; untick **Cloud Magnet** to search share links only).
+- **Priority Share-Link Search (`Vault → Google → Bing → DuckDuckGo`):**
+  - Prioritizes verified PikPak Share links from your **Priority Share Vault** (local JSON vault or live cloud index) first, followed sequentially by **Google Custom Search**, **Bing Search**, and **DuckDuckGo**.
+  - **Cloud Magnet On by Default:** the **Cloud Magnet** checkbox (`Knaben`, `Torrents-CSV`, `APIBay`) is ticked at start, but results are always ranked **Priority Vault shares → other share links → magnets**, so your own vault links stay on top. Untick it for share links only.
 - **Direct Link & Magnet Paste:** Paste any `https://mypikpak.com/s/...`, `magnet:?xt=urn:btih:...`, or 40-char `InfoHash` straight into the search bar to resolve and download immediately.
 - **Account buttons (sidebar):** one smart gold button — `+Register` (invite link above) while signed out, `👑 Upgrade VIP` on a Free account, `💼 Referral Pro` on a Premium account — then one smart `🔑 Sign In` button that turns into `🚪 Sign Out` once you are signed in → `⚙ Settings`. Sidebar order: Search → Cloud Drive → Downloads → History. In the Sign-In dialog the main button is **one smart button**: `Sign In Now` while you are signed out, `Sign Out` while you are signed in. The button below it is **Sign Up** when signed out, becomes `👑 Upgrade VIP` on a Free account and `💼 Referral Pro` on a Premium account. The account pill shows `used / limit` for **Free and Premium** accounts (Premium: `• VIP 120 GB/10 TB`).
 - **Download Queue in the Downloads tab:** the same full panel as in Search (speed, Pause / Resume / Stop / Open Folder / Clear, folder + file progress, Retry) so you can watch running and finished files there too.
@@ -58,10 +45,11 @@ Every free PikPak account starts with **6 GB** of high-speed cloud storage and i
 - **Real-Time Download HUD (`MB/s` Speed & Progress):**
   - **Download PC:** Caches the share or magnet on PikPak Cloud, resolves direct HTTPS links, streams with real-time **`MB/s` transfer speed**, progress bar + cancel support, and atomic `.part` file saving.
   - **Save Cloud:** Sends magnets straight to your PikPak Drive (`My Pack`) without using local bandwidth.
-- **🚀 Auto-Boost Parallel Downloads (8 to 16 Simultaneous Files):**
-  - The app checks your account tier automatically: **Free accounts download 1 file at a time**, while **PikPak VIP accounts auto-boost to 8 simultaneous files** (adjustable in **Settings from 1 to 16** via `parallel_downloads` in `config.json`).
+- **🚀 Auto-Boost Parallel Downloads (Free vs Premium):**
+  - The app checks your account automatically: **Free accounts download 1 file at a time**, **Premium accounts auto-boost to 8 files at once**.
+  - Premium parallel level is adjustable in **Settings from 1 to 16** (`parallel_downloads` in `config.json`, default `8`).
   - **Multi-folder queue:** several folders in the Download Queue are processed in parallel, always finishing the files of the **same folder first**.
-  - **Look-ahead:** when only the last few files of folder A remain, free slots are immediately filled with files from folder B (e.g. 2 files left in A → 6 files of B start, keeping 8–16 active).
+  - **Look-ahead:** when only the last few files of folder A remain, free slots are immediately filled with files from folder B (e.g. 2 files left in A → 6 files of B start, keeping 8 active).
   - **One Speed Limit for all streams:** the footer Speed Limit slider is a *total* MB/s shared across all parallel downloads.
 - **Daily Free-Limit Guard (20 GB/day):** Free accounts get a live `Today: X / 20 GB` counter in the footer (turns gold at 80%, red at 100%). When the allowance is used up, the app stops *before* restoring more shares and invites you to **[upgrade to Premium](https://mypikpak.com/drive/payment?invitation-code=33284309)**; files already downloading are allowed to finish. Change the cap with `daily_limit_gb` in `config.json` (`0` disables it).
 - **Resume & Fault Tolerance:**
@@ -78,9 +66,9 @@ Every free PikPak account starts with **6 GB** of high-speed cloud storage and i
 
 ## 🚀 Quick Start (Windows 64-bit)
 
-1. Go to the **[Releases](../../releases)** page and download **`PikPak-SD-v1.0-win64.zip`**.
+1. Go to the **[Releases](../../releases)** page and download **`PikPak-Cloud-Finder-win64.zip`**.
 2. Extract the `.zip` archive to any folder on your PC (no Python installation required).
-3. Double-click **`PikPak SD.exe`**, sign in with your PikPak account, and start searching!
+3. Double-click **`PikPak-Cloud-Finder.exe`**, sign in with your PikPak account, and start searching!
 
 ---
 
@@ -107,4 +95,4 @@ If PikPak triggers a web image CAPTCHA on your IP address:
 
 ## ⚠️ Disclaimer
 
-This project is an unofficial companion utility for PikPak users. It only queries publicly indexed sources and interacts with your own PikPak account via standard APIs. Users are responsible for complying with PikPak's Terms of Service and applicable local laws.
+This project is an unofficial client utility for PikPak users. It only queries publicly indexed sources and interacts with your own PikPak account via standard APIs. Users are responsible for complying with PikPak's Terms of Service and applicable local laws.

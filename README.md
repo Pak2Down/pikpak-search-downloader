@@ -12,7 +12,7 @@ A fast, lightweight **companion desktop utility for Windows** that pairs seamles
 
 Designed specifically for desktop power users who manage large download queues on PC:
 
-- **🔍 Multi-Source Public File & Link Discovery:** Searches verified share vaults and public web indexes (`Vault → Google → Bing → DuckDuckGo` + Cloud Magnets) so you can find public `mypikpak.com/s/` links and magnets right inside the app.
+- **🔍 Multi-Source Public File & Link Discovery:** Searches curated public indexes and major web search engines (Google, Bing, DuckDuckGo, and Cloud Magnets) so you can find public `mypikpak.com/s/` links and magnets right inside the app.
 - **🚀 8 to 16 Simultaneous File Downloads:** Automatically scales with your PikPak tier—Free accounts download cleanly at 1 file at a time, while **PikPak VIP** accounts auto-boost to **8 simultaneous files** (adjustable up to **16** in Settings).
 - **⚡ Segmented HTTP Range Acceleration:** Splits large files across up to **30 concurrent HTTP connections** with block-level resume to saturate your PC's download bandwidth.
 - **🧹 Automatic Cloud Space Housekeeping:** Cleans up temporary restored/cached files on your PikPak Drive right after downloading to your PC, plus a **1-Click Empty Trash** tool in Settings.
@@ -38,9 +38,9 @@ Every free PikPak account starts with **6 GB** of high-speed cloud storage and i
 
 ## ✨ Key Features
 
-- **Priority Share-Link Search (`Vault → Google → Bing → DuckDuckGo`):**
-  - Prioritizes verified PikPak Share links from your **Priority Share Vault** (local JSON vault or live cloud index) first, followed sequentially by **Google Custom Search**, **Bing Search**, and **DuckDuckGo**.
-  - **Cloud Magnet On by Default:** the **Cloud Magnet** checkbox (`Knaben`, `Torrents-CSV`, `APIBay`) is ticked at start, but results are always ranked **Priority Vault shares → other share links → magnets**, so your own vault links stay on top. Untick it for share links only.
+- **Multi-Source Share & Magnet Search:**
+  - Queries curated public PikPak share indexes alongside **Google Custom Search**, **Bing Search**, and **DuckDuckGo** to surface active `mypikpak.com/s/` links.
+  - **Cloud Magnet On by Default:** the **Cloud Magnet** checkbox (`Knaben`, `Torrents-CSV`, `APIBay`) is enabled by default so you can discover both direct share links and cloud-cacheable magnets in one search (share links are shown first; untick **Cloud Magnet** to search share links only).
 - **Direct Link & Magnet Paste:** Paste any `https://mypikpak.com/s/...`, `magnet:?xt=urn:btih:...`, or 40-char `InfoHash` straight into the search bar to resolve and download immediately.
 - **Account buttons (sidebar):** one smart gold button — `+Register` (invite link above) while signed out, `👑 Upgrade VIP` on a Free account, `💼 Referral Pro` on a Premium account — then one smart `🔑 Sign In` button that turns into `🚪 Sign Out` once you are signed in → `⚙ Settings`. Sidebar order: Search → Cloud Drive → Downloads → History. In the Sign-In dialog the main button is **one smart button**: `Sign In Now` while you are signed out, `Sign Out` while you are signed in. The button below it is **Sign Up** when signed out, becomes `👑 Upgrade VIP` on a Free account and `💼 Referral Pro` on a Premium account. The account pill shows `used / limit` for **Free and Premium** accounts (Premium: `• VIP 120 GB/10 TB`).
 - **Download Queue in the Downloads tab:** the same full panel as in Search (speed, Pause / Resume / Stop / Open Folder / Clear, folder + file progress, Retry) so you can watch running and finished files there too.
@@ -80,7 +80,7 @@ Every free PikPak account starts with **6 GB** of high-speed cloud storage and i
 
 1. Go to the **[Releases](../../releases)** page and download **`PikPak-SD-v1.0-win64.zip`**.
 2. Extract the `.zip` archive to any folder on your PC (no Python installation required).
-3. Double-click **`PikPak-SD.exe`**, sign in with your PikPak account, and start searching!
+3. Double-click **`PikPak SD.exe`**, sign in with your PikPak account, and start searching!
 
 ---
 
